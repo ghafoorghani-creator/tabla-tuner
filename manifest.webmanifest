@@ -1,0 +1,10 @@
+{
+  "name": "سر‌یاب و سرعت‌یاب تبله",
+  "short_name": "تونر تبله",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#101a35",
+  "theme_color": "#101a35",
+  "lang": "fa",
+  "dir": "rtl"
+}
